@@ -77,4 +77,4 @@ Change colors by modifying CSS variables in `:root`:
 
 ## License
 
-Free to use and modify. No attribution required.
+Released under the [MIT License](LICENSE).
